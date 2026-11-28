@@ -45,6 +45,11 @@ int main() {
     runSimulation(playerFloor, playerRoom, energy, time, score,
                   inventory, inventoryCount, objectives, emergencyTripsLeft,
                   horizontalConn, roomEntities, entityCounts);
+                      // Game is over (win, loss or quit): write the final session report
+    writeGameSummaryReport("out/game_summary.txt",
+                           score, energy, time,
+                           objectives, objectives[OBJ_MISSION_WON]);
+    std::cout << "Summary saved to out/game_summary.txt\n";
 
     return 0;
 }
