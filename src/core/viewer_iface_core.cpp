@@ -50,12 +50,12 @@ void renderRoomDetails(int floor, int room, const char roomEntities[NUM_FLOORS][
     int arr_floor = floor-1;
     int arr_room = room-1;
     
-    if(arr_floor<0 or arr_floor>(NUM_FLOORS-1))
+    if(arr_floor<0 || arr_floor>(NUM_FLOORS-1))
      {
         cout<<"Invalid Floor"<<endl;   
         return;
      }
-    if(arr_room<0 or arr_room>ROOMS_PER_FLOOR-1)
+    if(arr_room<0 || arr_room>ROOMS_PER_FLOOR-1)
     {
         cout<<"Invalid Room"<<endl;   
         return;
