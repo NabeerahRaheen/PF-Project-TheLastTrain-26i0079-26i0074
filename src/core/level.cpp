@@ -1,5 +1,6 @@
 #include "level.h"
 #include "util.h"
+#include "physics.h"
 #include<iostream>
 #include<string>
 #include<fstream>
@@ -47,14 +48,44 @@ const char* getEntityName(char entitySymbol){
 bool validateStartingRoom(int startFloor, int startRoom,
                           const char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1]){
                             // no need of it rn but do it later 
-                            (void)horizontalConn;
+                            
                             if(startFloor<1 || startFloor>NUM_FLOORS){
                             return false;
                             }
                             if(startRoom<1 || startRoom>ROOMS_PER_FLOOR){
                                 return false;
                             }
-                            return true;
+          bool reached[NUM_FLOORS][ROOMS_PER_FLOOR];
+    for(int f=0;f<NUM_FLOORS;f++){
+        for(int r=0;r<ROOMS_PER_FLOOR;r++){
+            reached[f][r]=false;
+        }
+    }
+    reached[startFloor-1][startRoom-1]=true;   // start room is reached
+
+    // keep marking rooms connected to a reached room, until nothing new is marked
+    bool changed=true;
+    while(changed){
+        changed=false;
+        for(int f1=1;f1<=NUM_FLOORS;f1++){
+            for(int r1=1;r1<=ROOMS_PER_FLOOR;r1++){
+                if(!reached[f1-1][r1-1]){
+                    continue;
+                }//which other rooms player can go
+                for(int f2=1;f2<=NUM_FLOORS;f2++){
+                    for(int r2=1;r2<=ROOMS_PER_FLOOR;r2++){
+                        char type=' ';
+                        if(!reached[f2-1][r2-1] &&
+                           isDirectlyConnected(f1,r1,f2,r2,horizontalConn,type)){
+                            reached[f2-1][r2-1]=true;
+                            changed=true;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    return reached[5-1][2-1];   // the train room f5 r2(won)
 }
 bool loadInitialState(const char* filename,
                       int& playerFloor, int& playerRoom,

@@ -29,13 +29,17 @@ int main() {
     const char* initStateFile = "data/initial-state.txt";
 
     if (!loadBuildingMap(mapFile, horizontalConn, roomEntities, entityCounts)) {
-        std::cerr << "Error: Could not load " << mapFile << "\n";
+        cerr << "Error: Could not load " << mapFile << "\n";
         return 1;
     }
 
     if (!loadInitialState(initStateFile, playerFloor, playerRoom, energy, time, score,
                           inventory, inventoryCount, objectives, emergencyTripsLeft)) {
-        std::cerr << "Error: Could not load " << initStateFile << "\n";
+        cerr << "Error: Could not load " << initStateFile << "\n";
+        return 1;
+    }
+        if (!validateStartingRoom(playerFloor, playerRoom, horizontalConn)) {
+        cerr << "Error! the train (F5-R2) cannot be reached from this start room"<<endl;
         return 1;
     }
 
