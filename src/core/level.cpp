@@ -183,57 +183,84 @@ bool loadBuildingMap(const char* filename,
         }
     }
 // map reading
-    char nameLine[MAX_LINE_LEN];
-    char itemLine[MAX_LINE_LEN];
-    char trash[MAX_LINE_LEN];
-
     
-    if(!file.getline(trash,MAX_LINE_LEN)) return false;
-    if(!file.getline(trash,MAX_LINE_LEN)) return false;
+    char roomNamesLine[MAX_LINE_LEN];   
+    char itemsLine[MAX_LINE_LEN];      
+    char skipLine[MAX_LINE_LEN];       // for title and hash lines
 
-    
-    for(int floor=NUM_FLOORS-1; floor>=0; floor--){
-        if(!file.getline(nameLine,MAX_LINE_LEN)) return false;  
-        if(!file.getline(itemLine,MAX_LINE_LEN)) return false;  
-        if(!file.getline(trash,MAX_LINE_LEN))    return false;  
+  
+    if (!file.getline(skipLine, MAX_LINE_LEN)) 
+    return false;
+    if (!file.getline(skipLine, MAX_LINE_LEN))
+     return false;
+
+   
+    for (int floor = NUM_FLOORS - 1; floor >= 0; floor--) {
 
        
-        int labelPos[ROOMS_PER_FLOOR];
-        int found=0;
-        for(int i=0; nameLine[i]!='\0' && found<ROOMS_PER_FLOOR; i++){
-            if(nameLine[i]=='F'){
-                labelPos[found]=i;
-                found++;
+        if (!file.getline(roomNamesLine, MAX_LINE_LEN)) 
+        return false;
+        if (!file.getline(itemsLine, MAX_LINE_LEN))    
+         return false;
+        if (!file.getline(skipLine, MAX_LINE_LEN))     
+         return false;
+
+       
+        int labelStart[ROOMS_PER_FLOOR];
+        int labelsFound = 0;
+
+        int i = 0;
+        while (roomNamesLine[i] != '\0' && labelsFound < ROOMS_PER_FLOOR) {
+            if (roomNamesLine[i] == 'F') {
+                labelStart[labelsFound] = i;  
+                labelsFound++;
+            }
+            i++;
+        }
+
+        if (labelsFound != ROOMS_PER_FLOOR) {  
+            return false;
+        }
+
+       
+        for (int gap = 0; gap < ROOMS_PER_FLOOR - 1; gap++) {
+            int pos = labelStart[gap + 1] - 2;
+            char letter = roomNamesLine[pos];
+
+            if (letter == '1') {
+              
+                horizontalConn[floor][gap] = CONN_NONE;
+            }
+            else {
+               
+                horizontalConn[floor][gap] = letter;
             }
         }
-        if(found!=ROOMS_PER_FLOOR) return false;   
 
         
-        for(int g=0; g<ROOMS_PER_FLOOR-1; g++){
-            char c=nameLine[labelPos[g+1]-2];
-            if(c=='1'){                     
-                horizontalConn[floor][g]=CONN_NONE;
-            }
-            else{
-                horizontalConn[floor][g]=c;
-            }
+        int lineLength = 0;
+        while (itemsLine[lineLength] != '\0') {
+            lineLength++;
         }
 
-        
-        int len=0;
-        while(itemLine[len]!='\0') len++;
+        for (int room = 0; room < ROOMS_PER_FLOOR; room++) {
+            
+            int col = labelStart[room] - 1;
 
-        for(int r=0; r<ROOMS_PER_FLOOR; r++){
-            int i=labelPos[r]-1;
-            while(i<len && itemLine[i]!='|'){
-                if(itemLine[i]!=' ' && entityCounts[floor][r]<MAX_ENTITIES_PER_ROOM){
-                    roomEntities[floor][r][entityCounts[floor][r]]=itemLine[i];
-                    entityCounts[floor][r]++;
+            
+            while (col < lineLength && itemsLine[col] != '|') {
+                char symbol = itemsLine[col];
+                int count = entityCounts[floor][room];
+
+                if (symbol != ' ' && count < MAX_ENTITIES_PER_ROOM) {
+                    roomEntities[floor][room][count] = symbol;  
+                    entityCounts[floor][room]++;                
                 }
-                i++;
+                col++;
             }
         }
     }
+
     file.close();
     return true;
 }
