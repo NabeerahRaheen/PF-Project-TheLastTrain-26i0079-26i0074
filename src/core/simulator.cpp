@@ -116,6 +116,22 @@ void runSimulation(int& playerFloor, int& playerRoom,
                       }
                     }
                    }
+                   else if(stringEquals(arr, "save"))
+                   {
+                    bool saved = saveGameStateToFile("out/savegame.txt", playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, objectives, emergencyTripsLeft, roomEntities, entityCounts);
+                    if(saved == true)
+                      cout<<"Game Data Saved"<<endl;
+                    else
+                      cout<<"Data could not be saved"<<endl;
+                   }
+                   else if(stringEquals(arr,"load"))
+                   {
+                    bool load = loadGameStateFromFile("out/savegame.txt", playerFloor, playerRoom, energy, time, score, inventory, inventoryCount, objectives, emergencyTripsLeft, roomEntities, entityCounts);
+                     if(load == true)
+                      cout<<"Game Data Loaded"<<endl;
+                    else
+                      cout<<"Load Failed"<<endl;
+                   }
                    else{
                     cout<<"unknown Command"<<endl;
                   }
