@@ -1,20 +1,20 @@
-The Player has Lost
-Score is: 0
-The Remaining Energy is: 100
-The Remaining Time is: 50
-Collect Master Key : [ ]
-Find Digit Clue 4 : [ ]
-Find Digit Clue 2 : [ ]
-Find Digit Clue 7 : [ ]
-Unlock Cabinet : [ ]
-Find Train Key : [ ]
-Collect Fuse : [ ]
-Install Fuse : [ ]
-Collect Lift Pass : [ ]
-Activate Lift 2 : [ ]
+The Player is Victorious
+Score is: 220
+The Remaining Energy is: 34
+The Remaining Time is: 6
+Collect Master Key : [X]
+Find Digit Clue 4 : [X]
+Find Digit Clue 2 : [X]
+Find Digit Clue 7 : [X]
+Unlock Cabinet : [X]
+Find Train Key : [X]
+Collect Fuse : [X]
+Install Fuse : [X]
+Collect Lift Pass : [X]
+Activate Lift 2 : [X]
 Rescue Passenger : [ ]
 Collect Cat Carrier : [ ]
 Secure Cat : [ ]
-Prepare Train : [ ]
-Mission Won : [ ]
+Prepare Train : [X]
+Mission Won : [X]
 Mission Failed : [ ]
