@@ -3,6 +3,7 @@
 #include "logger.h"
 #include "viewer_iface.h"
 #include <iostream>
+using namespace std;
 
 int main() {
     // Player State Primitives
@@ -38,9 +39,9 @@ int main() {
         return 1;
     }
 
-    std::cout << "===========================================\n";
-    std::cout << " THE LAST TRAIN - SIMULATION INITIALIZED   \n";
-    std::cout << "===========================================\n";
+    cout << "===========================================\n";
+    cout << " THE LAST TRAIN - SIMULATION INITIALIZED   \n";
+    cout << "===========================================\n";
 
     runSimulation(playerFloor, playerRoom, energy, time, score,
                   inventory, inventoryCount, objectives, emergencyTripsLeft,
@@ -49,7 +50,14 @@ int main() {
     writeGameSummaryReport("out/game_summary.txt",
                            score, energy, time,
                            objectives, objectives[OBJ_MISSION_WON]);
-    std::cout << "Summary saved to out/game_summary.txt\n";
+    cout << "Summary saved to out/game_summary.txt\n";
+      saveGameStateToFile("out/savegame.txt",
+                        playerFloor, playerRoom, energy, time, score,
+                        inventory, inventoryCount, objectives, emergencyTripsLeft,
+                        roomEntities, entityCounts);
+    cout << "Game state saved to out/savegame.txt\n";
 
     return 0;
-}
+}  
+
+ 

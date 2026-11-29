@@ -1,0 +1,384 @@
+enter the room(1-4) where you want to go=enter the floor(1-5) where you want to go============================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F1 -R2
+Energy: 100 / 100
+Time: 50 / 50
+Score: 0
+Emergency Lift Trips: 0
+Items Left in Backpack: (0 / 10 ):Inventory is Empty
+
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F1 -R2
+Energy: 100 / 100
+Time: 50 / 50
+Score: 0
+Emergency Lift Trips: 0
+Items Left in Backpack: (0 / 10 ):Inventory is Empty
+
+you successfully picked up Master Key
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F1 -R2
+Energy: 99 / 100
+Time: 49 / 50
+Score: 10
+Emergency Lift Trips: 0
+Items Left in Backpack: (1 / 10 ):< 
+
+you moved to room=2Floor= 2
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F2 -R2
+Energy: 95 / 100
+Time: 46 / 50
+Score: 10
+Emergency Lift Trips: 0
+Items Left in Backpack: (1 / 10 ):< 
+
+you moved to room=1Floor= 2
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F2 -R1
+Energy: 93 / 100
+Time: 45 / 50
+Score: 10
+Emergency Lift Trips: 0
+Items Left in Backpack: (1 / 10 ):< 
+
+you moved to room=1Floor= 3
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F3 -R1
+Energy: 91 / 100
+Time: 44 / 50
+Score: 10
+Emergency Lift Trips: 0
+Items Left in Backpack: (1 / 10 ):< 
+
+you moved to room=2Floor= 3
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F3 -R2
+Energy: 89 / 100
+Time: 43 / 50
+Score: 10
+Emergency Lift Trips: 0
+Items Left in Backpack: (1 / 10 ):< 
+
+look around!
+4 = Clue Digit 4
+you found clue digit 4!
+* = Fuse
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F3 -R2
+Energy: 88 / 100
+Time: 42 / 50
+Score: 20
+Emergency Lift Trips: 0
+Items Left in Backpack: (1 / 10 ):< 
+
+you successfully picked up Fuse
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F3 -R2
+Energy: 87 / 100
+Time: 41 / 50
+Score: 20
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< * 
+
+you moved to room=3Floor= 3
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F3 -R3
+Energy: 84 / 100
+Time: 39 / 50
+Score: 20
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< * 
+
+you moved to room=4Floor= 3
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F3 -R4
+Energy: 82 / 100
+Time: 38 / 50
+Score: 20
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< * 
+
+you successfully picked up Lift pass
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F3 -R4
+Energy: 81 / 100
+Time: 37 / 50
+Score: 40
+Emergency Lift Trips: 0
+Items Left in Backpack: (3 / 10 ):< * ( 
+
+fuse is installed successfully
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F3 -R4
+Energy: 80 / 100
+Time: 36 / 50
+Score: 60
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=3Floor= 3
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F3 -R3
+Energy: 78 / 100
+Time: 35 / 50
+Score: 60
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=2Floor= 3
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F3 -R2
+Energy: 75 / 100
+Time: 33 / 50
+Score: 60
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=1Floor= 3
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F3 -R1
+Energy: 73 / 100
+Time: 32 / 50
+Score: 60
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=1Floor= 2
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F2 -R1
+Energy: 71 / 100
+Time: 31 / 50
+Score: 60
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=2Floor= 2
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F2 -R2
+Energy: 69 / 100
+Time: 30 / 50
+Score: 60
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=3Floor= 1
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F1 -R3
+Energy: 65 / 100
+Time: 27 / 50
+Score: 60
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=3Floor= 2
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F2 -R3
+Energy: 61 / 100
+Time: 24 / 50
+Score: 60
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=4Floor= 2
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F2 -R4
+Energy: 59 / 100
+Time: 23 / 50
+Score: 60
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=4Floor= 4
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F4 -R4
+Energy: 55 / 100
+Time: 20 / 50
+Score: 60
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=3Floor= 4
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F4 -R3
+Energy: 53 / 100
+Time: 19 / 50
+Score: 60
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+look around!
+2 = clue digit 2
+you found clue digit 2!
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F4 -R3
+Energy: 52 / 100
+Time: 18 / 50
+Score: 70
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=4Floor= 4
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F4 -R4
+Energy: 50 / 100
+Time: 17 / 50
+Score: 70
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=4Floor= 5
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F5 -R4
+Energy: 46 / 100
+Time: 14 / 50
+Score: 70
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=3Floor= 5
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F5 -R3
+Energy: 43 / 100
+Time: 12 / 50
+Score: 70
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=2Floor= 5
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F5 -R2
+Energy: 41 / 100
+Time: 11 / 50
+Score: 70
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=1Floor= 5
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F5 -R1
+Energy: 39 / 100
+Time: 10 / 50
+Score: 70
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+look around!
+7 = clue digit 7
+you found clue digit 7!
+^ = Cabinet
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F5 -R1
+Energy: 38 / 100
+Time: 9 / 50
+Score: 80
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+successfully unlock the cabinet
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F5 -R1
+Energy: 37 / 100
+Time: 8 / 50
+Score: 120
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+you moved to room=2Floor= 5
+<=========================================>
+Status
+<=========================================>
+Location(Floor-Room) F5 -R2
+Energy: 35 / 100
+Time: 7 / 50
+Score: 120
+Emergency Lift Trips: 0
+Items Left in Backpack: (2 / 10 ):< ( 
+
+Train is prepared
+MIssion completed!
+<=========================================>
+MISSION OBJECTIVES
+<=========================================>
+[X] Collect Master Key
+[X] Find Digit Clue 4
+[X] Find Digit Clue 2
+[X] Find Digit Clue 7
+[X] Unlock Cabinet
+[X] Find Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[X] Prepare Train
+[X] Mission Won
+[ ] Mission Failed
+Summary saved to out/game_summary.txt
+Game state saved to out/savegame.txt
