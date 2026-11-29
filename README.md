@@ -20,6 +20,13 @@ g++ -std=c++17 -Wall -Wextra -Iinclude src/core/*.cpp -o last_train
 ```
 
 ## About the Game
+CS-1002: Programming Fundamentals (AI & DS)
+Final Semester Project, Fall 2026
+
+Team:
+- Muhammad Saim Gul (26i-0074)
+- Nabeerah Raheen (26i-0079)
+
 The Last Train is a game where you type commands and take turns to solve puzzles and escape. Every move uses up Energy and Time, so you need to plan your route before you act. The game shows a simple map of a building with 5 floors and 4 rooms on each floor, 20 rooms in total. Rooms are named like F3-R2, which means floor 3, room 2. Your goal is to reach the escape train in F5-R2, on the top floor.
 
 You pick the room you start in. You begin with full Energy (100) and Time (50). If either reaches zero, you lose. Your score starts at zero, and your backpack can carry up to 10 items.
