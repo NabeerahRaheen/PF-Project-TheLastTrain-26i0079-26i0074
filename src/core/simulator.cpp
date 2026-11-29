@@ -20,6 +20,8 @@ void runSimulation(int& playerFloor, int& playerRoom,
                     char arr[MAX_LINE_LEN];//for comands
                     while(true){
                     renderDashboard(playerFloor,playerRoom,energy,time,score,inventory,inventoryCount,emergencyTripsLeft);
+                    renderRoomDetails(playerFloor, playerRoom, roomEntities, entityCounts[playerFloor-1][playerRoom-1]);
+                    renderAsciiBuilding(playerFloor, playerRoom);
                     cout<<endl;
                     cin.getline(arr,MAX_LINE_LEN);
                     if(cin.fail()){
