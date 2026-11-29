@@ -17,7 +17,7 @@ void runSimulation(int& playerFloor, int& playerRoom,
                    char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1],
                    char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
                    int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR]){
-                    char arr[MAX_LINE_LEN];//for comands
+                    char *arr=new char[MAX_LINE_LEN];//for comands
                     while(true){
                     renderDashboard(playerFloor,playerRoom,energy,time,score,inventory,inventoryCount,emergencyTripsLeft);
                     renderRoomDetails(playerFloor, playerRoom, roomEntities, entityCounts[playerFloor-1][playerRoom-1]);
@@ -152,6 +152,7 @@ void runSimulation(int& playerFloor, int& playerRoom,
                     break;          
                    }
                   }
+                  delete [] arr;
                   }
                  
                    

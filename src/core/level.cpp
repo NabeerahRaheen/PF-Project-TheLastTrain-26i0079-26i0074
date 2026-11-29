@@ -121,7 +121,8 @@ bool loadInitialState(const char* filename,
                                  cout<<"enter the floor(1-5) where you want to go=";
                                  cin>>playerFloor;
                         
-}       
+}   
+cin.ignore(1000,'\n');    
 return true;                     
                       }
 bool loadBuildingMap(const char* filename,
