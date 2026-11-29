@@ -92,7 +92,7 @@ ifstream load(filename);
 if(!load.is_open())
   return false;
 
-  char box[MAX_NAME_LEN];
+char box[MAX_NAME_LEN];
 
 load>>box>>box>>box>>playerFloor;
 load>>box>>box>>box>>playerRoom;
