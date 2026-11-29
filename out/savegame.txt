@@ -1,14 +1,14 @@
-Player Floor is: 5
+Player Floor is: 1
 Player Room is: 2
-Player Energy is: 34
-Time Left is: 6
-Score is: 220
+Player Energy is: 100
+Time Left is: 50
+Score is: 0
 Emergency Trips Left: 0
-Inventory: 2 <  ( 
-Objectives 1 1 1 1 1 1 1 1 1 1 0 0 0 1 1 0
+Inventory: 0
+Objectives 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 Rooms
 0
-0
+1 <
 0
 1 )
 0
@@ -16,9 +16,9 @@ Rooms
 1 \
 0
 0
-1 4
+2 4 *
 1 ~
-1 ;
+2 ; (
 1 !
 2 % $
 1 2
