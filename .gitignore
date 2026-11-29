@@ -1,0 +1,5 @@
+game
+last_train
+*.exe
+*.o
+.DS_Store
