@@ -85,3 +85,54 @@ save.close();
 return true;
 }
 
+bool loadGameStateFromFile(const char* filename, int& playerFloor, int& playerRoom, int& energy, int& time, int& score, char inventory[MAX_INVENTORY_CAPACITY], int& inventoryCount, bool objectives[NUM_OBJECTIVES], int& emergencyTripsLeft, char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM], int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR])
+
+{
+ifstream load(filename);
+if(!load.is_open())
+  return false;
+
+  char box[MAX_NAME_LEN];
+
+load>>box>>box>>box>>playerFloor;
+load>>box>>box>>box>>playerRoom;
+load>>box>>box>>box>>energy;
+load>>box>>box>>box>>time;
+load>>box>>box>>score;
+load>>box>>box>>box>>emergencyTripsLeft;
+
+load>>box>>inventoryCount;
+if(inventoryCount<0 || inventoryCount>MAX_INVENTORY_CAPACITY)
+   return false;
+for(int i=0;i<inventoryCount;i++)
+{
+    load>>inventory[i];
+}
+
+load>>box;
+for(int i=0;i<NUM_OBJECTIVES;i++)
+{
+    load>>objectives[i];
+}
+
+load>>box;
+for(int i=0;i<NUM_FLOORS;i++)
+{
+    for(int j=0;j<ROOMS_PER_FLOOR;j++)
+    {
+     load>>entityCounts[i][j];
+     if(entityCounts[i][j]<0 || entityCounts[i][j]>MAX_ENTITIES_PER_ROOM)
+        return false;
+     for(int k=0;k<entityCounts[i][j];k++)
+       {
+         load>>roomEntities[i][j][k]; 
+       }
+    }
+}
+
+if(load.fail())
+   return false;
+load.close();
+
+return true;
+}
