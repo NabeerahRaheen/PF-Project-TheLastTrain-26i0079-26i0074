@@ -101,9 +101,12 @@ load>>box>>box>>box>>time;
 load>>box>>box>>score;
 load>>box>>box>>box>>emergencyTripsLeft;
 
-load>>box>>inventoryCount;
-if(inventoryCount<0 || inventoryCount>MAX_INVENTORY_CAPACITY)
+
+int tempCount;
+load>>box>>tempCount;
+if(tempCount<0 || tempCount > MAX_INVENTORY_CAPACITY)
    return false;
+inventoryCount = tempCount;
 for(int i=0;i<inventoryCount;i++)
 {
     load>>inventory[i];
@@ -120,13 +123,15 @@ for(int i=0;i<NUM_FLOORS;i++)
 {
     for(int j=0;j<ROOMS_PER_FLOOR;j++)
     {
-     load>>entityCounts[i][j];
-     if(entityCounts[i][j]<0 || entityCounts[i][j]>MAX_ENTITIES_PER_ROOM)
-        return false;
-     for(int k=0;k<entityCounts[i][j];k++)
-       {
-         load>>roomEntities[i][j][k]; 
-       }
+        int tempRoom;
+        load>>tempRoom;
+        if(tempRoom<0 || tempRoom>MAX_ENTITIES_PER_ROOM)
+           return false;
+        entityCounts[i][j]=tempRoom;
+        for(int k=0;k<entityCounts[i][j];k++)
+        {
+           load>>roomEntities[i][j][k]; 
+        }
     }
 }
 
